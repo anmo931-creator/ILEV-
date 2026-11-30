@@ -1,0 +1,6 @@
+{
+  "name": "ILEVÉ | Haute Beauté des Lèvres",
+  "description": "Plataforma de comerç electrònic d'alta cosmètica labial: pintallavis vellutats, perfiladors d'alta precisió, gloss voluminitzador i l'innovador producte estrella 2-en-1.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
